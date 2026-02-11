@@ -1,0 +1,2 @@
+Lisk Sepolia Contract Address: 0x6384c4941BAf45c5bB53F34EdC100e23f0FF4f9F
+Arc Contract Address: 0x6384c4941BAf45c5bB53F34EdC100e23f0FF4f9F
